@@ -1,1 +1,1 @@
-![](https://ibb.co/YB1xxjR)
+![](https://i.ibb.co/JjG99kB/Homepage-wireframe.png)
