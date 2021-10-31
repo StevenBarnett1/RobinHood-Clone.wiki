@@ -4,16 +4,15 @@ By Steven Barnett - Visit [Stevenhood](https://robbinghood-app.herokuapp.com)
 
 ## Description
 
-Stevenhood is a fullstack app that allows user to buy and sell stocks, add stocks to watchlists, view current stock prices, and how those prices have changed over time. Financial Modeling Prep, Finnhub, and alphaAdvantage are the 3 APIs used to pull various data across the site. On the dashboard page, a request is sent to finnhub for each stock in your holdings and watchlists. Current price data as well as past price data is grabbed and used to plot points on the graphs. The parsing of API data mostly happens inside of the redux store. 
-
+Stevenhood is a fullstack clone of the brokerage Robinhood. It allows users to buy and sell stocks, create watchlists, add stocks to watchlists, view their portfolio value, stock prices, and how those prices have changed over time. Information on individual sections below.
 
 ## Backend Technologies Used
 
-The backend of Stevenhood was built using Python Flask and the SQLAlchemy ORM. Flask is the library used to set up the backend server whilst SQLAlchemy is how that server communicates with the PostgreSQL database. The tables in the database include Users, Watchlists, Watchlist_Stocks, Holdings, and Stocks. 
+The backend of Stevenhood was built using Python Flask and the SQLAlchemy ORM. Flask was used to set up the backend server whilst SQLAlchemy was used as a tunnel between that server and the PostgreSQL database. The tables in the database include Users, Watchlists, Watchlist_Stocks, Holdings, and Stocks. 
 
 ## Frontend Technologies Used
 
-The frontend of Stevenhood was built using React and Redux. Fetch requests are made to the backend server from thunk actions inside of the redux store. The results from these requests are saved to then saved to a redux slice of state. Whenever a value in redux state changes it forces a re-render on any react component using that state. 
+The frontend of Stevenhood was built using React and Redux. Fetch requests are made to the backend server from thunk actions inside of the redux store. The results from these requests are saved to then saved to a redux slice of state. Whenever a value in redux state changes it forces a re-render on any react component using that state. Rechart was the react library used to create the line chart and scatterplot graphs. 
 
 ## Splash Page
 
