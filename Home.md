@@ -1,4 +1,6 @@
 # StevenHood
 
-By Steven Barnett [Stevenhood](https://robbinghood-app.herokuapp.com)- visit
+By Steven Barnett - Visit [Stevenhood](https://robbinghood-app.herokuapp.com)
+
+Table of Contents 
 
