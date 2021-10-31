@@ -6,32 +6,32 @@ By Steven Barnett - Visit [Stevenhood](https://robbinghood-app.herokuapp.com)
 Stevenhood is a fullstack app that allows user to buy and sell stocks, add stocks to watchlists, view current stock prices, and how those prices have changed over time. Financial Modeling Prep, Finnhub, and alphaAdvantage are the 3 APIs used to pull various data across the site. On the dashboard page, a request is sent to finnhub for each stock in your holdings and watchlists. Current price data as well as past price data is grabbed and used to plot points on the graphs. The parsing of API data mostly happens inside of the redux store. 
 
 
-Backend Technologies Used:
+##Backend Technologies Used:
 
 The backend of Stevenhood was built using Python Flask and the SQLAlchemy ORM. Flask is the library used to set up the backend server whilst SQLAlchemy is how that server communicates with the PostgreSQL database. The tables in the database include Users, Watchlists, Watchlist_Stocks, Holdings, and Stocks. 
 
-Frontend Technologies Used:
+##Frontend Technologies Used:
 
 The frontend of Stevenhood was built using React and Redux. Fetch requests are made to the backend server from thunk actions inside of the redux store. The results from these requests are saved to then saved to a redux slice of state. Whenever a value in redux state changes it forces a re-render on any react component using that state. 
 
-#Splash Page:
+##Splash Page:
 
 The splash page is a direct clone of robin hoods splashpgage, with 3 main sections: Investing for everyone, introducing IPO access, and introducing fractional shares. At the bottom of this page is a footer with my name and links to my GitHub and linkedin.
 
-#Signup Page:
+##Signup Page:
 
 The signup page has a user type their email, first name, last name, and password. There are validations for each field, no field can be greater than 256 characters, email field must be an email, and none of the fields can be blank. There is a link to the login page for users who already have an account.
 
-#Login Page:
+##Login Page:
 
 The login page has a user type their email and password. If an email is not found in the database, the user will be notified, if the email is found but the password is incorrect, the user will be notified. Both fields require user input. If a user does not have an account, they may click on the link to redirect them to the signup page.
 
-#Navbar
+##Navbar
 
 The navbar contains 4 components. The Robinhood logo redirects the user to the dashboard if they are logged in, and to the splash page if they are not logged in. The search bar is described below. The sun icon is a button that toggles the theme of the website from dark to light. The door is a button to log out the current user and redirect them to the splash page. 
 
 
-# Dashboard Page:
+## Dashboard Page:
 
 On the dashboard page, there are several main components that are displayed. The first is a portfolio graph displaying how the total value of your portfolio has changed throughout the day. You may also filter by different time frames, including week, month, 3 month, 1 year, and all time. Previous price data will be pulled from the finnhub API and compiled into data points for the graph. The second component is the buying power container, where a user may add buying power. The next is daily gainers and daily losers, pulling data from the financial modeling prep API. These containers display the biggest losers and winners in the stocks market today. Each of them are also links to their individual stock pages. If the stock is not in the database, on adding it to a watchlist or holdings, the stock is first added to the database. The next component is news, this pulls recent news articles from the finnhub API, calculates how long ago they were posted (in hours, minutes, days, etc.) from unix timestamps, and displays them in a list. On the right side of the dashboard is a list of a users holdings, their watchlists, and their watchlist stocks.
 
