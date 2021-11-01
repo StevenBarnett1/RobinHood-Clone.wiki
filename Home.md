@@ -1,6 +1,6 @@
 # Stevenhood
 
-By Steven Barnett - Visit [Stevenhood](https://robbinghood-app.herokuapp.com)
+By Steven Barnett - Visit [Stevenhood](https://stevenhood.herokuapp.com/)
 
 ## Description
 
