@@ -1,1 +1,1 @@
-![](https://i.ibb.co/t8jgWpq/db-schema.png)
+![](https://i.ibb.co/kgz0W1K/Screen-Shot-2021-10-31-at-7-41-11-PM.png)
